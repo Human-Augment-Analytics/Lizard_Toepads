@@ -9,6 +9,14 @@ for PACE model sharing, development responsibilities, registration and app verif
 the completed E2E experiment, and current integration availability.
 For a visual walkthrough and document map, download the [HTML guide](docs/mlflow-guide.html) and open it in a browser.
 
+## Reading collection tags
+
+The [ID card reader](id-card-parsing/README.md) detects a Spring 2026 tag,
+aligns it to the blank form and reads text and checkboxes. It has a separate
+Python environment and includes the detector weights. See the
+[LizardMorph walkthrough](https://github.com/Human-Augment-Analytics/LizardMorph/blob/main/docs/card-ocr.md)
+to try it with a blank form or review a scan and export your corrections.
+
 ## System Overview
 
 The project is split into two distinct parts:

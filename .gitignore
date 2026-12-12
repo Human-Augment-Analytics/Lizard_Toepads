@@ -5,6 +5,9 @@
 /data/*
 !/data/data.yaml
 
+# ID card parsing source images and nested scan folders (large, do not commit)
+id-card-parsing/data/
+
 # Documents
 *.pdf
 
@@ -14,6 +17,7 @@ __pycache__/
 *$py.class
 *.so
 .Python
+.coverage*
 
 # Virtual environments
 .venv/
